@@ -90,7 +90,7 @@ Afriment Virtual Assistant Bootcamp — Completed.
 
 ### Afriment Virtual Assistant Bootcamp
 
-![Afriment VA Certificate](VA%20certificate.png)
+![Afriment VA Certificate](file.png)
 
 ## CONTACT ME
 
