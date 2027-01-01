@@ -59,5 +59,5 @@ Project work included:
 ## Contact
 
 **LinkedIn:** https://www.linkedin.com/in/gideon-obeten-3434933a5/
-
+**Download my CV:** [View My Resume](Gideon-Obeten-AI-Powered-Virtual-Assistant-CV.pdf)
 Thank you for visiting my portfolio. I am open to remote opportunities in virtual assistance, administrative support, and digital operations.
