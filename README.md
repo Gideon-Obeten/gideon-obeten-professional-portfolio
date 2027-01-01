@@ -1,64 +1,101 @@
-# Gideon Obeten
-### AI-Powered Virtual Assistant
+# GIDEON OBETEN
+### AI-POWERED VIRTUAL ASSISTANT
 
-Welcome to my professional portfolio. I help individuals and teams stay organised and work more efficiently through reliable virtual assistance, clear communication, and practical digital tools.
+I am an organised, detail-oriented and proactive Virtual Assistant with practical training in digital administration, workflow coordination and AI-powered productivity tools.
 
-## About Me
+I help businesses stay organised by managing administrative tasks, organising information, coordinating schedules and supporting efficient digital operations.
 
-I am an AI-Powered Virtual Assistant trained in administrative support and digital operations. I enjoy helping teams manage information, coordinate tasks, organise workflows, and communicate clearly.
+## ABOUT ME
 
-I have completed the Afriment Virtual Assistant Bootcamp and earned a certificate. I am continuing to build my skills through practical projects and ongoing learning.
+I am passionate about helping businesses work smarter through effective communication, organisation and technology.
 
-## Core Skills
+I have completed the Afriment Virtual Assistant Bootcamp, where I gained practical experience using digital tools to support business operations.
+
+My strongest skills are communication, attention to detail and organisation.
+
+## CORE SKILLS
 
 - Email and inbox management
 - Calendar and appointment scheduling
-- Administrative and virtual assistance
-- Google Workspace and file organisation
+- Administrative assistance
+- Google Workspace
 - Online research and data entry
-- CRM organisation and record updates
-- Email marketing and audience organisation
+- CRM management
+- Email marketing
 - Meeting and task coordination
-- Document preparation and reporting
-- Workflow support and automation tools
-- Communication and attention to detail
+- Document and report preparation
+- Workflow automation
+- Digital file organisation
 
-## Tools
+## TOOLS I USE
 
 - Google Workspace
-- MailerLite
+- Gmail
+- Google Drive
+- Google Calendar
 - Slack
-- Zapier
-- n8n
+- Trello
+- MailerLite
 - Zoho CRM
 - Odoo CRM
+- Zapier
+- n8n
 - AI productivity tools
 
-## Featured Project
+## PROJECT PORTFOLIO
 
-### FuturePath Coaching — Digital Operations Buildout
+### 1. FUTUREPATH COACHING
+**Digital Operations Buildout**
 
-A practical virtual-assistant capstone project focused on setting up digital operations for a fictional coaching business.
+This project involved developing a digital operations system for a fictional career coaching business.
 
-Project work included:
+My work included:
 
-- Organising a structured Google Drive folder system
-- Setting up Gmail filters and inbox workflows
-- Planning calendar and cohort scheduling
-- Creating a Slack communication policy
-- Supporting a 14-day coaching camp workflow
-- Publishing a MailerLite landing page
-- Setting up email marketing and subscriber organisation
-- Preparing CRM records and operational documentation
-- Using Google Forms for information collection
+- Organising digital files and folders.
+- Setting up email management workflows.
+- Planning calendar and scheduling operations.
+- Creating team communication guidelines.
+- Organising project tasks.
+- Developing email marketing campaigns.
+- Organising subscriber information.
+- Setting up CRM records and workflows.
+- Exploring automation opportunities.
 
-## Certification
+**PROJECT EVIDENCE**
 
-**Afriment Virtual Assistant Bootcamp — Completed**
+#### Gmail Management
+![Gmail Management](gmail%201.png)
 
-## Contact
+#### Calendar Management
+![Calendar Management](calendar%201.png)
 
-**LinkedIn:** https://www.linkedin.com/in/gideon-obeten-3434933a5/
+#### MailerLite Email Marketing
+![MailerLite](mailerlite%201.png)
 
-**Download my CV:** [View My Resume](my%20resume.pdf)
-Thank you for visiting my portfolio. I am open to remote opportunities in virtual assistance, administrative support, and digital operations.
+#### Slack Communication
+![Slack](slack%201.png)
+
+#### Trello Project Management
+![Trello](trello%20practical%20%282%29.png)
+
+#### Zapier Automation
+![Zapier](zapier%20phase1.png)
+
+#### Zoho CRM
+![Zoho CRM](zoho%202.png)
+
+## CERTIFICATION
+
+Afriment Virtual Assistant Bootcamp — Completed.
+
+## CONTACT ME
+
+**Name:** Gideon Obeten
+
+**Professional Role:** AI-Powered Virtual Assistant
+
+**LinkedIn:** [Connect with me](https://www.linkedin.com/in/gideon-obeten-3434933a5/)
+
+**Resume:** [View My Resume](my%20resume.pdf)
+
+I look forward to supporting businesses with reliable, organised and efficient virtual assistance.
