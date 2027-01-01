@@ -88,6 +88,10 @@ My work included:
 
 Afriment Virtual Assistant Bootcamp — Completed.
 
+### Afriment Virtual Assistant Bootcamp
+
+![Afriment VA Certificate](VA%20certificate.png)
+
 ## CONTACT ME
 
 **Name:** Gideon Obeten
