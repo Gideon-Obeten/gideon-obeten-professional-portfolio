@@ -94,7 +94,9 @@ Afriment Virtual Assistant Bootcamp — Completed.
 
 ## COMPLETE CAPSTONE PROJECT
 
-[View My FuturePath Coaching Operations Manual](FuturePath%20Coaching%20Operations%20Manual.png.docx)
+## COMPLETE CAPSTONE PROJECT
+
+[View My FuturePath Coaching Operations Manual (PDF)](FuturePath%20Coaching%20Operations%20Manual.png%20%281%29-2.pdf)
 
 ## CONTACT ME
 
