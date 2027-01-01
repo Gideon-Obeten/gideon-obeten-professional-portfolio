@@ -92,6 +92,10 @@ Afriment Virtual Assistant Bootcamp — Completed.
 
 ![Afriment VA Certificate](file.png)
 
+## COMPLETE CAPSTONE PROJECT
+
+[View My FuturePath Coaching Operations Manual](FuturePath%20Coaching%20Operations%20Manual.png.docx)
+
 ## CONTACT ME
 
 **Name:** Gideon Obeten
